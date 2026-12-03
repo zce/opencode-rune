@@ -116,7 +116,7 @@ opencode-feature-notifications = { path = "../../features/notifications" }
 opencode-feature-open-in = { path = "../../features/open-in" }
 opencode-feature-updater = { path = "../../features/updater" }
 procwatch.workspace = true
-rune = { workspace = true, features = ["accessibility", "dbus", "keys-overlay", "metal-backend", "native-file-dialog", "svg", "tooling", "x11"] }
+rune = { workspace = true, features = ["accessibility", "dbus", "keys-overlay", "metal-backend", "native-file-dialog", "svg", "tooling", "wayland-csd-frame", "x11"] }
 rune-mac.workspace = true
 rune-notify.workspace = true
 rune-psychoscript = { workspace = true, default-features = false, features = ["runtime", "compiler", "serde"] }
